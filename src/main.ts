@@ -42,8 +42,8 @@ const camera = new THREE.PerspectiveCamera(
   0.1,
   100,
 );
-camera.position.set(0, 2.0, 5.8);
-camera.lookAt(0, 0.7, 0);
+camera.position.set(0, 1.7, 6.0);
+camera.lookAt(0, 0.6, 0);
 
 // ── Lighting ──────────────────────────────────────────────────────────────────
 
